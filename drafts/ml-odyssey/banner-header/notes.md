@@ -1,0 +1,1 @@
+- v001: imported from `ml-odyssey-private/mockup/banner-header-v1.svg`

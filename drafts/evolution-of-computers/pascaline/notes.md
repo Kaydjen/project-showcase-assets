@@ -1,0 +1,1 @@
+- v001: imported from `evolution-of-computers-private/diagram-trial/pascaline.svg`

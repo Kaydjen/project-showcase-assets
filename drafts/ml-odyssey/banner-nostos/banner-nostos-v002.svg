@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="t">
+<title id="t">NOSTOS — The Homecoming</title>
+<defs>
+  <radialGradient id="bgGrad" cx="50%" cy="50%" r="74%">
+    <stop offset="0%" stop-color="#0d0f13"/>
+    <stop offset="56%" stop-color="#08090c"/>
+    <stop offset="100%" stop-color="#040507"/>
+  </radialGradient>
+  <linearGradient id="divGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+    <stop offset="0%" stop-color="#8a929e" stop-opacity="0"/>
+    <stop offset="20%" stop-color="#8a929e" stop-opacity="0.34"/>
+    <stop offset="50%" stop-color="#8a929e" stop-opacity="0.46"/>
+    <stop offset="80%" stop-color="#8a929e" stop-opacity="0.34"/>
+    <stop offset="100%" stop-color="#8a929e" stop-opacity="0"/>
+  </linearGradient>
+</defs>
+<rect width="1200" height="300" fill="url(#bgGrad)"/>
+<text x="600" y="82" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="54" font-weight="500" letter-spacing="8" fill="#dde2ea">NOSTOS</text>
+<text x="600" y="118" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="20" font-weight="400" letter-spacing="5" fill="#8a929e" fill-opacity="0.72">νόστος</text>
+<text x="600" y="154" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="18" font-weight="400" letter-spacing="6" fill="#8a929e" fill-opacity="0.88">THE HOMECOMING</text>
+<rect x="300" y="193.5" width="600" height="1" fill="url(#divGrad)"/>
+<text x="600" y="248" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="23" font-weight="400" font-style="italic" letter-spacing="1.5" fill="#dde2ea">Every Odyssey has its Nostos.</text>
+</svg>

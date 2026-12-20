@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150" role="img" aria-label="Pascaline: a pin on one wheel lifts a weight, which drops and turns the next wheel">
+  <style>
+    .line { fill: none; stroke: #2b3a4a; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { fill: none; stroke: #8795a3; stroke-width: 1.2; stroke-linecap: round; }
+    .body { fill: #e8edf2; stroke: #2b3a4a; stroke-width: 2; }
+    .acc { fill: none; stroke: #e07a1f; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
+  </style>
+  <!-- two digit wheels: right-hand digit and the next one -->
+  <circle class="body" cx="46" cy="98" r="34"/>
+  <circle class="body" cx="154" cy="98" r="34"/>
+  <circle class="thin" cx="46" cy="98" r="21"/>
+  <circle class="thin" cx="154" cy="98" r="21"/>
+  <path class="thin" d="M46 77v-4M46 119v4M25 98h-4M67 98h4M31.2 83.2l-2.8-2.8M60.8 112.8l2.8 2.8M31.2 112.8l-2.8 2.8M60.8 83.2l2.8-2.8"/>
+  <path class="thin" d="M154 77v-4M154 119v4M133 98h-4M175 98h4M139.2 83.2l-2.8-2.8M168.8 112.8l2.8 2.8M139.2 112.8l-2.8 2.8M168.8 83.2l2.8-2.8"/>
+  <circle class="line" cx="46" cy="98" r="4"/>
+  <circle class="line" cx="154" cy="98" r="4"/>
+  <!-- pin on the first wheel that lifts the lever -->
+  <circle cx="63" cy="68.6" r="3.2" fill="#2b3a4a"/>
+  <!-- lever on its pivot -->
+  <path class="line" d="M62 60L98 46L122 50"/>
+  <circle class="body" cx="98" cy="46" r="3.5"/>
+  <!-- accent: the falling weight pushes one tooth of the next wheel (the carry) -->
+  <circle cx="124" cy="58" r="7" fill="#e07a1f"/>
+  <path class="acc" d="M124 65l7 7"/>
+  <path class="acc" d="M108 62v12M104 70l4 5 4-5"/>
+  <path class="acc" d="M168 56a40 40 0 0 0-16-14M156 39l-5 4 5 5"/>
+</svg>
