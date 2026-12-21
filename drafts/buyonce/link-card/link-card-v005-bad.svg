@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 150" width="900" height="150" role="img" aria-label="Shared Shopping Organizer">
+  <defs>
+    <radialGradient id="textRedBg" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#9e111d" stop-opacity="0.36"/>
+      <stop offset="48%" stop-color="#8b0e19" stop-opacity="0.20"/>
+      <stop offset="78%" stop-color="#6b0a13" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="cardClip">
+      <rect x="1" y="1" width="898" height="148" rx="7.5"/>
+    </clipPath>
+  </defs>
+  <rect x="0.5" y="0.5" width="899" height="149" rx="8" fill="#000000" stroke="#222222"/>
+  <g clip-path="url(#cardClip)">
+    <ellipse cx="450" cy="75" rx="340" ry="44" fill="url(#textRedBg)"/>
+  </g>
+  <text x="450" y="75" text-anchor="middle" dominant-baseline="central" font-family="'Playfair Display', Georgia, 'Times New Roman', serif" font-size="40" font-weight="600" letter-spacing="2.2" fill="#f3f3f3">Shared Shopping Organizer</text>
+</svg>

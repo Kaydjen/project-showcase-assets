@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 150" width="900" height="150" role="img" aria-label="Language Assistant">
+  <defs>
+    <radialGradient id="bgGrad" cx="50%" cy="50%" r="74%">
+      <stop offset="0%" stop-color="#111214"/>
+      <stop offset="56%" stop-color="#070809"/>
+      <stop offset="100%" stop-color="#000000"/>
+    </radialGradient>
+  </defs>
+  <rect x="0.5" y="0.5" width="899" height="149" rx="8" fill="url(#bgGrad)" stroke="#222222"/>
+  <text x="450" y="75" text-anchor="middle" dominant-baseline="central" font-family="'Playfair Display', Georgia, 'Times New Roman', serif" font-size="40" font-weight="600" letter-spacing="2.2" fill="#f3f3f3">Language Assistant</text>
+</svg>

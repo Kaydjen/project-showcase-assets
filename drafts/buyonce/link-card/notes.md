@@ -1,0 +1,7 @@
+- v001: initial draft with descriptive title "Shared Shopping Organizer" (BuyOnce Design 7 dark palette)
+- v002: Editorial Noir — pure black #000000, sharp corners, serif title, pointed blood-red #B11226 rule + center diamond and subtle crimson glow
+- v003: removed underline rule and center diamond, recentered title vertically
+- v004: button form — inset card with elevation drop shadow, top bevel sheen, crimson bottom rim, and pointed blood-red right arrow
+- v005: based on v003 — added light elongated blood-red background glow directly behind the title text
+- v006: based on v005 — widened blood-red backdrop to cover full text area evenly and lowered opacity to barely perceptible
+- v007: replaced red glow with ML-Odyssey-style subtle white radial gradient on pure black (#111214 -> #070809 -> #000000)
