@@ -8,4 +8,4 @@
 </a>
 ```
 
-Source: `drafts/buyonce/link-card/link-card-v007.svg`
+Source: `drafts/kaydjen-profile/link-cards/link-cards-v003.svg`

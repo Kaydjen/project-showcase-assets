@@ -1,0 +1,3 @@
+- v001: recommended — Playfair Display SemiBold (OFL) converted to SVG `<path>` with lining figures (`3D` aligned), 40px, tracking 0.5px, cap-height optical centering, softer radial glow (`#0e1013 -> #060708 -> #000000`) on GitHub dark grid
+- v002: alternative 1 — JetBrains Mono Medium (OFL) converted to `<path>`, 33px, tracking 1.2px, technical style matching `ml-odyssey/banner`
+- v003: alternative 2 — Inter Medium (OFL, opsz 32) converted to `<path>`, 37px, tracking 0.3px, clean minimal UI sans-serif
